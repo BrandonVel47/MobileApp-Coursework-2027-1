@@ -79,3 +79,7 @@ My work: the P5 and P6 screens and their tests. Credit to the repository team: M
 ## Evidence / Evidencia
 
 Before and after screenshots, including the pause menu and the case with no stock, are in the PR #18 description: [AplicacionesMoviles#18](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18).
+
+Video explicativo de mi contribución: [YouTube](https://www.youtube.com/watch?v=mmUcXaHatBA).
+
+Contribution video: [YouTube](https://www.youtube.com/watch?v=mmUcXaHatBA).
