@@ -20,15 +20,21 @@ El código de cada proyecto vive en su repositorio de origen. Cada ficha enlaza 
 
 <img src="politecnico-open-world/docs/img/cp02-selector.jpeg" width="280"> <img src="politecnico-open-world/docs/img/cp02-boton-menu.jpeg" width="280">
 
+<img src="politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="380">
+
 Videos de las pruebas en el repo de QA: [BrandonVel47/Examen1-POW-QA](https://github.com/BrandonVel47/Examen1-POW-QA).
 
 **EduTycoon**
 
 <img src="edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="380"> <img src="edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg" width="380">
 
+<img src="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a" width="360"> <img src="https://github.com/user-attachments/assets/fa9274d2-f655-4971-8171-180112012cac" width="360"> <img src="https://github.com/user-attachments/assets/45a15af7-99d6-4fe4-aaa0-a181a153f2d7" width="360"> <img src="https://github.com/user-attachments/assets/4d958780-13e7-40c7-ac2c-c5bf929e6b94" width="360">
+
 Video de mi contribución (3 min 43 s): [YouTube](https://www.youtube.com/watch?v=ciAIxBPqX8M).
 
 **ESCOM Tycoon: P5 y P6**
+
+<img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="360"> <img src="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da" width="360"> <img src="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37" width="360">
 
 Video de mi contribución: [YouTube](https://www.youtube.com/watch?v=mmUcXaHatBA).
 
@@ -51,15 +57,21 @@ Each project's source code lives in its origin repository. Each record links to 
 
 <img src="politecnico-open-world/docs/img/cp02-selector.jpeg" width="280"> <img src="politecnico-open-world/docs/img/cp02-boton-menu.jpeg" width="280">
 
+<img src="politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="380">
+
 QA videos: [BrandonVel47/Examen1-POW-QA](https://github.com/BrandonVel47/Examen1-POW-QA).
 
 **EduTycoon**
 
 <img src="edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="380"> <img src="edu-tycoon/docs/img/mejora-y-edificios-fantasma.jpeg" width="380">
 
+<img src="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a" width="360"> <img src="https://github.com/user-attachments/assets/fa9274d2-f655-4971-8171-180112012cac" width="360"> <img src="https://github.com/user-attachments/assets/45a15af7-99d6-4fe4-aaa0-a181a153f2d7" width="360"> <img src="https://github.com/user-attachments/assets/4d958780-13e7-40c7-ac2c-c5bf929e6b94" width="360">
+
 My contribution video (3 min 43 s): [YouTube](https://www.youtube.com/watch?v=ciAIxBPqX8M).
 
 **ESCOM Tycoon: P5 and P6**
+
+<img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="360"> <img src="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da" width="360"> <img src="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37" width="360">
 
 My contribution video: [YouTube](https://www.youtube.com/watch?v=mmUcXaHatBA).
 

@@ -75,6 +75,16 @@ Course materials and student portfolio for **Native Mobile Application Developme
 | BrandonVel47 | EduTycoon | Ghost buildings, animated construction and crews · [PR #23](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23) | [Open](proyectos/BrandonVel47/edu-tycoon/README.md) |
 | BrandonVel47 | ESCOM Tycoon | Day in progress and day summary (P5 and P6) · [PR #18](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18) | [Open](proyectos/BrandonVel47/escom-tycoon-p5-p6/README.md) |
 
+Captures:
+ ## Politecnico Open World:
+<img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg" width="360"> <img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-boton-menu.jpeg" width="360"> <img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="360">
+
+ ## EduTycoon:
+<img src="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="360"> <img src="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a" width="360"> <img src="https://github.com/user-attachments/assets/fa9274d2-f655-4971-8171-180112012cac" width="360"> 
+
+ ## ESCOM Tycoon:
+<img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="360"> <img src="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da" width="360"> <img src="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37" width="360">
+
 Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoon](https://www.youtube.com/watch?v=mmUcXaHatBA) · [POW QA](https://github.com/BrandonVel47/Examen1-POW-QA)
 
 </details>
