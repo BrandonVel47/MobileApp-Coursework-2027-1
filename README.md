@@ -66,7 +66,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 </details>
 
 <details>
-<summary><b>BrandonVel47</b>: Politécnico Open World, EduTycoon, ESCOM Tycoon and Práctica 3</summary>
+<summary><b>BrandonVel47</b>: Politécnico Open World, EduTycoon and ESCOM Tycoon</summary>
 <br>
 
 | Member | Project | What is submitted | Page |
@@ -74,7 +74,6 @@ Course materials and student portfolio for **Native Mobile Application Developme
 | BrandonVel47 | Politécnico Open World | Extraordinary finishers and practice mode · [PR #151](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/151) | [Open](proyectos/BrandonVel47/politecnico-open-world/README.md) |
 | BrandonVel47 | EduTycoon | Ghost buildings, animated construction and crews · [PR #23](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23) | [Open](proyectos/BrandonVel47/edu-tycoon/README.md) |
 | BrandonVel47 | ESCOM Tycoon | Day in progress and day summary (P5 and P6) · [PR #18](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18) | [Open](proyectos/BrandonVel47/escom-tycoon-p5-p6/README.md) |
-| BrandonVel47 | Práctica 3 | macOS in Docker, Swift, Flutter and KMP · [repository](https://github.com/BrandonVel47/Practica-3) | [Open](proyectos/BrandonVel47/practica-3-ios/README.md) |
 
 Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoon](https://www.youtube.com/watch?v=mmUcXaHatBA) · [POW QA](https://github.com/BrandonVel47/Examen1-POW-QA)
 
