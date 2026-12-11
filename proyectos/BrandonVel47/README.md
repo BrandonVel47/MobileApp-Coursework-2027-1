@@ -1,5 +1,7 @@
 # Brandon Velázquez Beltrán · DAMN 2027-1
 
+[Español](#español) · [English](#english)
+
 [@BrandonVel47](https://github.com/BrandonVel47) · IPN · ESCOM · 7CV4 · Boleta 2023630925
 
 ## Español

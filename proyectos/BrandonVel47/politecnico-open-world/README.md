@@ -1,5 +1,7 @@
 # Politécnico Open World: Extraordinary finishers and Resit Exam practice mode
 
+[Español](#español) · [English](#english)
+
 **Team project:** [gabrielhuav/PolitecnicoOpenWorld](https://github.com/gabrielhuav/PolitecnicoOpenWorld) · Kotlin Multiplatform / Compose
 **Individual contribution:** Brandon Velázquez Beltrán ([@BrandonVel47](https://github.com/BrandonVel47))
 **Pull request:** [gabrielhuav/PolitecnicoOpenWorld#151](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/151), merged. Author commit `eb65aeaa`, 8 Oct 2026.

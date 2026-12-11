@@ -1,5 +1,7 @@
 # ESCOM Tycoon: day in progress (P5) and day summary (P6) screens
 
+[Español](#español) · [English](#english)
+
 **Team project:** [hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles) · Flutter
 **Individual contribution:** Brandon Velázquez Beltrán ([@BrandonVel47](https://github.com/BrandonVel47))
 **Pull request:** [hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles#18](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18), merged 4 Dec 2026. My commit: `80b042a`.

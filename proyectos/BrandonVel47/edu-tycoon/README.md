@@ -1,5 +1,7 @@
 # EduTycoon: ghost buildings, animated construction crews and map view
 
+[Español](#español) · [English](#english)
+
 **Team project:** [JulioCesarCaballero/EDU_Tycoon](https://github.com/JulioCesarCaballero/EDU_Tycoon) · Kotlin · libGDX · Android
 **Individual contribution:** Brandon Velázquez Beltrán ([@BrandonVel47](https://github.com/BrandonVel47))
 **Pull request:** [JulioCesarCaballero/EDU_Tycoon#23](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23), merged 4 Dec 2026. My commits: `c56dd1a` (ghost buildings, animated construction, map view) and `838cc65` (construction crews, build timers and queue).
