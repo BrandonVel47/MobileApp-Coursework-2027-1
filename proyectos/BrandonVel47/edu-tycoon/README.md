@@ -87,3 +87,7 @@ My work: ghost buildings and animated construction with 3D rendering, crews, bui
 ## Evidence / Evidencia
 
 Capturas y videos antes y después (mapa completo, compra, mejora, fantasmas y panel de cuadrillas) están en la descripción del PR #23: [JulioCesarCaballero/EDU_Tycoon#23](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23). La matriz completa de 14 casos está en `docs/pruebas.md` del repo del equipo.
+
+Video explicativo de mi contribución (3 min 43 s): [YouTube](https://www.youtube.com/watch?v=ciAIxBPqX8M).
+
+Screenshots and before/after videos of my contribution are in the description of PR #23 above. The full 14-case QA matrix is in `docs/pruebas.md` of the team repository. Contribution video (3 min 43 s): [YouTube](https://www.youtube.com/watch?v=ciAIxBPqX8M).
