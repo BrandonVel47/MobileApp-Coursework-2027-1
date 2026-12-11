@@ -2,6 +2,8 @@
 
 [@BrandonVel47](https://github.com/BrandonVel47) · IPN · ESCOM · 7CV4 · Boleta 2023630925
 
+## Español
+
 | Proyecto | Qué se entrega | Ficha |
 |---|---|---|
 | Politécnico Open World | Remates Extraordinarios y modo Examen Extraordinario · [PR #151](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/151) | [Ver](politecnico-open-world/README.md) |
@@ -10,3 +12,14 @@
 | Práctica 3 | Aplicaciones nativas: macOS en Docker, Swift, Flutter y KMP · [repositorio](https://github.com/BrandonVel47/Practica-3) | [Ver](practica-3-ios/README.md) |
 
 El código de cada proyecto vive en su repositorio de origen. Cada ficha enlaza el PR o el commit que se entrega.
+
+## English
+
+| Project | What is submitted | Record |
+|---|---|---|
+| Politécnico Open World | Extraordinary finishers and Resit Exam practice mode · [PR #151](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/151) | [View](politecnico-open-world/README.md) |
+| EduTycoon | Ghost buildings, animated construction and construction crews · [PR #23](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23) | [View](edu-tycoon/README.md) |
+| ESCOM Tycoon: P5 and P6 | Day in progress and day summary · [PR #18](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18) | [View](escom-tycoon-p5-p6/README.md) |
+| Practice 3 | Native applications: macOS in Docker, Swift, Flutter and KMP · [repository](https://github.com/BrandonVel47/Practica-3) | [View](practica-3-ios/README.md) |
+
+Each project's source code lives in its origin repository. Each record links to the PR or commit being submitted.
