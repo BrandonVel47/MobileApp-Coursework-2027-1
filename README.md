@@ -56,6 +56,29 @@ Course materials and student portfolio for **Native Mobile Application Developme
 </details>
 
 <details>
+<summary><b>Javier-Gamez</b> · EduTycoon · Agenda IA</summary>
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/mqdefault.jpg" width="320" loading="lazy" alt="EduTycoon"></a>
+      <br><b>EduTycoon</b>
+      <br><sub>QA on a physical phone (CP-R12 to CP-R14) and AI-use declaration for the rival difficulty PR · Kotlin and libGDX</sub>
+      <br><a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/10">PR #10</a> · <a href="proyectos/Javier-Gamez/edu-tycoon/README.md">Open page</a> · <a href="https://youtu.be/24CzgLC0EOA">▶ Watch video</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/mqdefault.jpg" width="320" loading="lazy" alt="Agenda IA"></a>
+      <br><b>Agenda IA</b>
+      <br><sub>Agent tools to edit and delete notes, and pending reminders · Kotlin and Compose</sub>
+      <br><a href="https://github.com/jesusGoliat/Agenda_AI/pull/7">PR #7</a> · <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8">PR #8</a> · <a href="proyectos/Javier-Gamez/agenda-ia/README.md">Open page</a> · <a href="https://youtu.be/D8VQOgi1uKE">▶ Watch video</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details>
 <summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
 <br>
 

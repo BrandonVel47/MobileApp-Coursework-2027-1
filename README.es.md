@@ -56,6 +56,29 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 </details>
 
 <details>
+<summary><b>Javier-Gamez</b> · EduTycoon · Agenda IA</summary>
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/mqdefault.jpg" width="320" loading="lazy" alt="EduTycoon"></a>
+      <br><b>EduTycoon</b>
+      <br><sub>QA en celular físico (CP-R12 a CP-R14) y declaración de IA del PR de dificultad del rival · Kotlin y libGDX</sub>
+      <br><a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/10">PR #10</a> · <a href="proyectos/Javier-Gamez/edu-tycoon/README.md">Ver ficha</a> · <a href="https://youtu.be/24CzgLC0EOA">▶ Ver video</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/mqdefault.jpg" width="320" loading="lazy" alt="Agenda IA"></a>
+      <br><b>Agenda IA</b>
+      <br><sub>Herramientas del agente para editar y borrar notas, y recordatorios pendientes · Kotlin y Compose</sub>
+      <br><a href="https://github.com/jesusGoliat/Agenda_AI/pull/7">PR #7</a> · <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8">PR #8</a> · <a href="proyectos/Javier-Gamez/agenda-ia/README.md">Ver ficha</a> · <a href="https://youtu.be/D8VQOgi1uKE">▶ Ver video</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details>
 <summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
 <br>
 
